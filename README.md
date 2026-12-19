@@ -58,3 +58,20 @@ It allows students to add, edit, delete, search and track assignments.
 The Student Assignment Tracker provides a simple and
 effective way to manage academic assignments and deadlines.
 It demonstrates the practical use of HTML, CSS and JavaScript.
+## Git Workflow Practical
+
+This project uses Git and GitHub for version control.
+
+### Git operations performed
+- Repository initialization
+- Git configuration
+- Adding and committing files
+- Branch creation and switching
+- Branch merging
+- Remote repository connection
+- Push, pull and fetch operations
+- GitHub Pages deployment
+
+### Project Deployment
+
+The Student Assignment Tracker is deployed using GitHub Pages.
