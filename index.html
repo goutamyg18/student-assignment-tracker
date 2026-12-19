@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Assignment Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <aside class="sidebar">
+        <h2>📚 AssignTrack</h2>
+        <p class="side-subtitle">Student Workspace</p>
+
+        <nav>
+            <a href="#dashboard">▦ Dashboard</a>
+            <a href="#assignments">📋 Assignments</a>
+            <a href="#add-section">＋ Add Assignment</a>
+        </nav>
+
+        <div class="side-bottom">
+            <p>College Assignment</p>
+            <small>Management System</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <h1>Student Dashboard</h1>
+                <p>Manage your assignments and deadlines.</p>
+            </div>
+            <div class="student-profile">
+                <span>👨‍🎓</span>
+                <div>
+                    <strong>Student</strong>
+                    <small>BCA Student</small>
+                </div>
+            </div>
+        </header>
+
+        <section id="dashboard">
+            <h2>Overview</h2>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <p>Total Assignments</p>
+                    <h2 id="totalCount">0</h2>
+                </div>
+                <div class="stat-card">
+                    <p>Pending</p>
+                    <h2 id="pendingCount">0</h2>
+                </div>
+                <div class="stat-card">
+                    <p>Submitted</p>
+                    <h2 id="submittedCount">0</h2>
+                </div>
+                <div class="stat-card">
+                    <p>Overdue</p>
+                    <h2 id="overdueCount">0</h2>
+                </div>
+            </div>
+
+            <div class="progress-section">
+                <div class="progress-heading">
+                    <h3>Assignment Completion</h3>
+                    <strong id="progressText">0%</strong>
+                </div>
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+                <p id="progressMessage">Start completing your assignments!</p>
+            </div>
+        </section>
+
+        <section id="add-section" class="form-section">
+            <h2 id="formHeading">Add New Assignment</h2>
+
+            <form id="assignmentForm">
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label>Assignment Title</label>
+                        <input type="text" id="title"
+                               placeholder="Enter assignment title" required>
+                    </div>
+
+                    <div class="field">
+                        <label>Subject</label>
+                        <select id="subject" required>
+                            <option value="">Select Subject</option>
+                            <option>DBMS</option>
+                            <option>Computer Networks</option>
+                            <option>Software Engineering</option>
+                            <option>Data Mathematics</option>
+                            <option>Programming in C++</option>
+                            <option>Python</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>Faculty Name</label>
+                        <input type="text" id="faculty"
+                               placeholder="Enter faculty name" required>
+                    </div>
+
+                    <div class="field">
+                        <label>Due Date</label>
+                        <input type="date" id="dueDate" required>
+                    </div>
+
+                    <div class="field">
+                        <label>Priority</label>
+                        <select id="priority" required>
+                            <option value="Low">Low</option>
+                            <option value="Medium" selected>Medium</option>
+                            <option value="High">High</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>Status</label>
+                        <select id="status">
+                            <option value="Pending">Pending</option>
+                            <option value="Submitted">Submitted</option>
+                        </select>
+                    </div>
+
+                    <div class="field full-width">
+                        <label>Description</label>
+                        <textarea id="description"
+                                  placeholder="Enter assignment details"></textarea>
+                    </div>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" id="saveButton">
+                        Add Assignment
+                    </button>
+                    <button type="button" class="cancel-btn"
+                            id="cancelEdit" hidden>
+                        Cancel Edit
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section id="assignments" class="assignment-section">
+            <div class="section-heading">
+                <div>
+                    <h2>My Assignments</h2>
+                    <p>View and manage all your academic tasks.</p>
+                </div>
+            </div>
+
+            <div class="filters">
+                <input type="search" id="searchInput"
+                       placeholder="Search assignments...">
+
+                <select id="filterStatus">
+                    <option value="All">All Status</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Submitted">Submitted</option>
+                    <option value="Overdue">Overdue</option>
+                </select>
+
+                <select id="filterSubject">
+                    <option value="All">All Subjects</option>
+                    <option>DBMS</option>
+                    <option>Computer Networks</option>
+                    <option>Software Engineering</option>
+                    <option>Data Mathematics</option>
+                    <option>Programming in C++</option>
+                    <option>Python</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div id="assignmentList" class="assignment-list">
+                <p class="empty-message">No assignments available yet.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Student Assignment Tracker | Mini Project</p>
+        </footer>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,411 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5fa;
+    color: #202b40;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 245px;
+    background: #17243b;
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.side-subtitle {
+    color: #aab6c9;
+    margin-bottom: 40px;
+    font-size: 13px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar nav a {
+    color: #dce4f2;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover {
+    background: #304461;
+    color: white;
+}
+
+.side-bottom {
+    margin-top: auto;
+    border-top: 1px solid #46536b;
+    padding-top: 20px;
+    line-height: 1.7;
+}
+
+.side-bottom small {
+    color: #aab6c9;
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.topbar h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.topbar p,
+.section-heading p {
+    color: #788397;
+}
+
+.student-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+}
+
+.student-profile span {
+    font-size: 27px;
+}
+
+.student-profile strong,
+.student-profile small {
+    display: block;
+}
+
+.student-profile small {
+    color: #788397;
+    margin-top: 4px;
+}
+
+#dashboard > h2,
+.form-section > h2 {
+    margin-bottom: 20px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.stat-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #e7eaf0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.03);
+}
+
+.stat-card p {
+    color: #788397;
+    font-size: 14px;
+}
+
+.stat-card h2 {
+    margin-top: 15px;
+    font-size: 30px;
+    color: #254b83;
+}
+
+.progress-section,
+.form-section,
+.assignment-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 25px;
+    border: 1px solid #e7eaf0;
+}
+
+.progress-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #e7ebf2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0%;
+    background: #2879d0;
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+#progressMessage {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #788397;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.field input,
+.field select,
+.field textarea,
+.filters input,
+.filters select {
+    padding: 12px;
+    border: 1px solid #d9deea;
+    border-radius: 7px;
+    font-size: 14px;
+    width: 100%;
+    background: white;
+    color: #202b40;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    outline: 2px solid #9fc8f5;
+    border-color: #2879d0;
+}
+
+.field textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    border: none;
+    background: #2867b2;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #194e91;
+}
+
+.cancel-btn {
+    background: #788397;
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.assignment-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.assignment-card {
+    border: 1px solid #e1e6ef;
+    border-radius: 10px;
+    padding: 20px;
+    background: #fff;
+    overflow-wrap: anywhere;
+}
+
+.assignment-card h3 {
+    margin-bottom: 12px;
+    color: #243b5c;
+}
+
+.assignment-card p {
+    color: #68768a;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 5px 5px 5px 0;
+}
+
+.pending {
+    background: #fff1d6;
+    color: #996000;
+}
+
+.submitted {
+    background: #d9f6e5;
+    color: #167342;
+}
+
+.overdue {
+    background: #ffe0e0;
+    color: #b52d2d;
+}
+
+.priority {
+    background: #e8efff;
+    color: #315ca3;
+}
+
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.card-actions button {
+    padding: 9px 12px;
+    font-size: 12px;
+}
+
+.edit-btn {
+    background: #2879a8;
+}
+
+.delete-btn {
+    background: #c43d4b;
+}
+
+.complete-btn {
+    background: #258554;
+}
+
+.empty-message {
+    color: #788397;
+    text-align: center;
+    padding: 30px;
+    grid-column: 1 / -1;
+}
+
+footer {
+    text-align: center;
+    color: #8993a3;
+    padding: 30px 0 10px;
+    font-size: 13px;
+}
+
+@media (max-width: 950px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .app {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .sidebar nav a {
+        font-size: 13px;
+        padding: 9px;
+    }
+
+    .side-bottom {
+        display: none;
+    }
+
+    .main-content {
+        padding: 18px;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 15px;
+    }
+
+    .form-grid,
+    .assignment-list,
+    .filters {
+        grid-template-columns: 1fr;
+    }
+}
